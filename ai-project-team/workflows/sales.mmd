@@ -1,0 +1,18 @@
+flowchart TD
+ A[Lead or existing client] --> B[Qualify and match portfolio]
+ B --> C[Draft proposal]
+ C --> D{PM approved?}
+ D -- No --> C
+ D -- Pending --> H[Wait for reviewer]
+ D -- Yes --> E[Negotiate]
+ E --> F{Material change?}
+ F -- Yes --> C
+ F -- No --> G{Authorized and signed?}
+ G -- Yes --> I[Verified order]
+ G -- No --> H
+ I --> J{PM confirms work?}
+ J -- No --> H
+ J -- Yes --> K[Validate invoice]
+ K --> L{Approved and unique?}
+ L -- Yes --> M[Issue and verify invoice]
+ L -- No --> H
