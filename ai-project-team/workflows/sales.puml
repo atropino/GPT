@@ -1,0 +1,31 @@
+@startuml
+actor Customer
+participant Sales
+database CRM
+participant "PM / human reviewer" as PM
+participant Approver
+participant Billing
+Sales -> CRM: Read lead and portfolio references
+Sales -> Customer: Discuss needs
+Sales -> PM: Feasibility review
+alt approved
+ PM --> Sales: Confirm scope
+ Sales -> Approver: Contract authorization
+ alt signed and authorized
+  Sales -> CRM: Register order
+  PM -> Sales: Confirm work
+  Sales -> Billing: Validate invoice
+  Sales -> Approver: Billing approval
+  alt approved and unique
+   Sales -> Billing: Issue invoice
+   Billing --> Sales: Invoice ID
+  else blocked
+   Sales -> CRM: Record blocker
+  end
+ else blocked
+  Sales -> CRM: Record blocker
+ end
+else pending or rejected
+ Sales -> CRM: Record blocker
+end
+@enduml
