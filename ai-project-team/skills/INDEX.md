@@ -1,0 +1,2 @@
+# Skill registry v0.1.0
+Active specification: sales/SKILL.md. Shared core includes context minimization, communication, audit, access controls and handoff. Future modular skills: prompt-optimization, communication, knowledge-management, process-modeling, agent-handoff, security. Load only relevant approved instructions.
