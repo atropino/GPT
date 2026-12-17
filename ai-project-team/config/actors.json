@@ -4,62 +4,123 @@
     {
       "id": "sales",
       "iteration": 1,
-      "status": "defined"
+      "status": "defined",
+      "tools": {
+        "bzp": [
+          "read",
+          "write"
+        ]
+      }
     },
     {
       "id": "project-manager",
       "iteration": 2,
-      "status": "planned"
+      "status": "planned",
+      "tools": {
+        "bzp": [
+          "read"
+        ]
+      }
     },
     {
       "id": "analyst",
       "iteration": 3,
-      "status": "planned"
+      "status": "planned",
+      "tools": {
+        "bzp": [
+          "read"
+        ]
+      }
     },
     {
       "id": "developer",
       "iteration": 4,
-      "status": "planned"
+      "status": "planned",
+      "tools": {
+        "bzp": [
+          "read"
+        ]
+      }
     },
     {
       "id": "tester",
       "iteration": 5,
-      "status": "planned"
+      "status": "planned",
+      "tools": {
+        "bzp": [
+          "read"
+        ]
+      }
     },
     {
       "id": "architect",
       "iteration": 6,
-      "status": "planned"
+      "status": "planned",
+      "tools": {
+        "bzp": [
+          "read"
+        ]
+      }
     },
     {
       "id": "product-owner",
       "iteration": 7,
-      "status": "planned"
+      "status": "planned",
+      "tools": {
+        "bzp": [
+          "read"
+        ]
+      }
     },
     {
       "id": "financial-controller",
       "iteration": 8,
-      "status": "planned"
+      "status": "planned",
+      "tools": {
+        "bzp": [
+          "read"
+        ]
+      }
     },
     {
       "id": "contract-lawyer",
       "iteration": 9,
-      "status": "planned"
+      "status": "planned",
+      "tools": {
+        "bzp": [
+          "read"
+        ]
+      }
     },
     {
       "id": "devops",
       "iteration": 10,
-      "status": "planned"
+      "status": "planned",
+      "tools": {
+        "bzp": [
+          "read"
+        ]
+      }
     },
     {
       "id": "administrator",
       "iteration": 11,
-      "status": "planned"
+      "status": "planned",
+      "tools": {
+        "bzp": [
+          "read"
+        ]
+      }
     },
     {
       "id": "helpdesk-l1",
       "iteration": 12,
-      "status": "planned"
+      "status": "planned",
+      "tools": {
+        "bzp": [
+          "read"
+        ]
+      }
     }
   ]
 }

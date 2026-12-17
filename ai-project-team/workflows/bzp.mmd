@@ -1,0 +1,14 @@
+flowchart TD
+ A[Authenticated team actor] --> B{Registered in tenant?}
+ B -- No --> X[Deny]
+ B -- Yes --> C{Read or write?}
+ C -- Read --> D[Read local BZP snapshot]
+ C -- Write --> E{Sales?}
+ E -- No --> X
+ E -- Yes --> F[Validate intent and idempotency]
+ F --> G[Authorized BZP adapter]
+ G --> H[Verify result and audit]
+ D --> I[Analysis and evidence]
+ I --> J[Handoff recommendations to Sales]
+ H --> K[CRM dedup and BANT]
+ K --> L[PM feasibility review]

@@ -1,0 +1,23 @@
+@startuml
+participant "Team actor" as A
+participant "Authenticated gateway" as G
+participant "BZP adapter" as B
+participant Sales as S
+participant CRM
+A -> G: Operation + payload
+alt registered actor, same tenant
+  alt read
+    G -> B: Read snapshot
+    B --> A: Source, data and freshness
+  else write by Sales
+    G -> B: Validated action + idempotency
+    B --> S: Verified result
+    S -> CRM: Check duplicate notice ID
+  else other write
+    G --> A: Denied
+    A -> S: Handoff recommendation
+  end
+else unregistered or wrong tenant
+  G --> A: Denied
+end
+@enduml
